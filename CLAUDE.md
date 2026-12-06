@@ -56,6 +56,41 @@ Pages pick one of two treatments, and components are paired to them:
 
 `Nav` is shared and always uses the 1200px `.container` so the logo doesn't shift between shells.
 
+### Copy rules: No BS
+
+The motto is "No BS" and it binds the copy itself.
+
+Never invent facts, stats, capabilities, offers, pricing, or client details. Every claim on the
+site must trace to something Dylan or Alex confirmed. Confirmed true (Dec 2026): answers cite
+their sources; client data stays the client's and never trains anyone's model; data is secured
+with standard best practices; built to WCAG standards; pilots end with client staff evaluating
+the system; Alex has trained 1,000+ professionals across the US, Asia, and Europe. Confirmed
+false or unverified, never claim: a staff review queue for AI output; hands-on experience with
+ArchivesSpace/CONTENTdm/PastPerfect/EAD/IIIF; grant co-writing; guaranteed Section 508 approval;
+Amazon or Walmart as clients or under "trusted by" (Dylan allows them under a "companies we've
+worked with" label, his call, Dec 2026); any invented number. When new copy needs a claim not on the true
+list, ask Dylan instead of writing it.
+
+Avoid AI-sounding writing: no "not X, but Y" or "X, not Y" constructions, no rule-of-three
+fragment strings, no trailing "-ing" analysis clauses, no "unlock/seamless/leverage/cutting-edge/
+transformative/robust/empower", no "serves as/boasts/offers" for "is/has", no em-dash-heavy
+prose, no vague attribution ("institutions increasingly recognize"). Every line should be
+falsifiable and read aloud like a person talking.
+
+### Team facts for all copy
+
+Dylan is a staff engineer; he builds the software. Alex is the CEO and the process and training
+lead; he is not an engineer. Never describe the firm as "two engineers" or "two senior engineers",
+and never use headcount framing at all: no "two people", "two-person", "two founders", "2
+consultants" (Dylan vetoed it, Dec 2026). Say "we", "its founders", or name Alex and Dylan, and
+name the role split when it matters.
+
+### Numbered row markers are banned
+
+Never add `num` fields ("01", "02", ...) or `*-num` label columns to section rows anywhere on the
+site, including new pages built from existing row patterns. They were removed site-wide in Dec 2026
+at Dylan's request. Row grids start at the title column (`300px 1fr`).
+
 ### Styling
 
 All CSS is one file: `src/styles/global.css`, imported once by `base.astro`. Tokens in `:root`

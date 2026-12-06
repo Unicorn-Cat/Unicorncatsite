@@ -10,22 +10,19 @@ import FooterPolished from "../components/FooterPolished.astro";
  */
 const routes = [
     {
-        num: "01",
         title: "Home",
         href: "",
         body: "What we do, how we work, and the engagements we take on.",
     },
     {
-        num: "02",
         title: "The Workbench",
         href: "blog",
         body: "Our blog. What we're learning, what worked, and what we broke.",
     },
     {
-        num: "03",
         title: "About us",
         href: "about",
-        body: "The two people you would actually be working with.",
+        body: "Who you would actually be working with.",
     },
 ];
 ---
@@ -56,7 +53,6 @@ const routes = [
                         href={route.href}
                         class:list={["uc-row", "go-row", i === routes.length - 1 && "last"]}
                     >
-                        <span class="go-num">{route.num}</span>
                         <h3>{route.title}</h3>
                         <p>{route.body}</p>
                         <span class="go-arrow">→</span>
@@ -120,7 +116,7 @@ const routes = [
     }
     .go-row {
         display: grid;
-        grid-template-columns: 80px 300px 1fr 40px;
+        grid-template-columns: 300px 1fr 40px;
         gap: 32px;
         padding: 36px 16px;
         margin: 0 -16px;
@@ -130,10 +126,6 @@ const routes = [
     }
     .go-row.last {
         border-bottom: 1px solid var(--uc-border);
-    }
-    .go-num {
-        font-size: var(--fs-nav);
-        color: var(--uc-text-4);
     }
     .go-row h3 {
         font-family: var(--font-display);

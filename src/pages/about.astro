@@ -9,31 +9,28 @@ const team = [
     name: "Alex Gunter",
     role: "CEO",
     photoLabel: "Photo of Alex Gunter",
-    photo: undefined,
-    bio: "Alex leads the training and process side — the work of getting AI out of the demo and into the daily habits of a real team. He runs the on-site workshops and the adoption engagements.",
+    photo: "team-alex.jpeg",
+    bio: "Alex has trained over 1,000 professionals across the US, Asia, and Europe on practical, ethical uses of generative AI and automation. Before Unicorncat, he spent eight years in Air Force contracting, managing a $139.9 million portfolio of projects.",
   },
   {
     name: "Dylan Paulus",
     role: "CTO",
     photoLabel: "Photo of Dylan Paulus",
     photo: "team-dylan.jpeg",
-    bio: "Dylan builds the software — the connectors, internal tools, and automations that turn a stuck process into a solved one. If a vendor says it can't be done, this is the desk it lands on.",
+    bio: "Dylan has over 15 years of experience building software and leading teams across game development, power grids, fintech, education, and asset management.",
   },
 ];
 
 const how = [
   {
-    num: "01",
     title: "We watch the work first",
     body: "Before we recommend anything, we sit with your team and map where the hours actually go. Most of the value is found here, not in a tool.",
   },
   {
-    num: "02",
     title: "We build the smallest thing that works",
     body: "No platform projects, no year-long roadmaps. The two-week tool that pays for itself beats the six-figure system that never ships.",
   },
   {
-    num: "03",
     title: "We leave you able to run it",
     body: "Every engagement ends with your team trained and a plain-English runbook. Success is you not needing to call us again.",
   },
@@ -65,13 +62,13 @@ const how = [
         give people back the time to do the work that actually matters.
       </p>
       <p class="believe-body">
-        We help small and mid-sized companies adopt AI the honest way: find the two or three places
-        it genuinely helps, roll it out so it sticks, and train your team to keep going without us.
-        When a tool doesn't exist, we build it. When AI is the wrong answer, we say so.
+        We help small and mid-sized organizations adopt AI the honest way: find the two or three
+        places it genuinely helps, roll it out so it sticks, and train your team to keep going
+        without us. When a tool doesn't exist, we build it. When AI is the wrong answer, we say so.
       </p>
       <p class="believe-body last">
         No account managers. No junior team learning on your budget. When you hire Unicorncat, you
-        work directly with the two people who founded it.
+        work directly with its founders.
       </p>
     </div>
   </div>
@@ -95,7 +92,6 @@ const how = [
               <h3>{member.name}</h3>
               <div class="team-role">{member.role}</div>
               <p class="team-bio">{member.bio}</p>
-              <p class="team-placeholder">placeholder bio — send us the real one</p>
             </div>
           ))
         }
@@ -111,7 +107,6 @@ const how = [
         {
           how.map((item, i) => (
             <div class:list={["how-row", i === how.length - 1 && "last"]}>
-              <span class="how-num">{item.num}</span>
               <h3>{item.title}</h3>
               <p>{item.body}</p>
             </div>
@@ -245,7 +240,7 @@ const how = [
   }
   .how-row {
     display: grid;
-    grid-template-columns: 80px 300px 1fr;
+    grid-template-columns: 300px 1fr;
     gap: 32px;
     padding: 36px 0;
     border-top: 1px solid var(--uc-border);
@@ -253,10 +248,6 @@ const how = [
   }
   .how-row.last {
     border-bottom: 1px solid var(--uc-border);
-  }
-  .how-num {
-    font-size: 15px;
-    color: var(--uc-text-4);
   }
   .how-row h3 {
     font-family: var(--font-display);

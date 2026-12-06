@@ -1,0 +1,244 @@
+---
+import Base from "../layouts/base.astro";
+import Nav from "../components/Nav.astro";
+import ContactTrigger from "../components/ContactTrigger.astro";
+import FooterPolished from "../components/FooterPolished.astro";
+
+const answers = [
+  {
+    q: "Where does our data go?",
+    a: "Nowhere. Your collections and your patrons' queries stay yours and never train anyone's model. We secure your data with standard best practices and tell you exactly which model runs where.",
+  },
+  {
+    q: "Does it make things up?",
+    a: "Every answer cites the record it came from. When the records don't hold an answer, it says so.",
+  },
+  {
+    q: "Does it replace staff?",
+    a: "No. Never. The archivist stays the authority.",
+  },
+  {
+    q: "Will it pass our accessibility review?",
+    a: "We build to WCAG accessibility standards.",
+  },
+];
+---
+
+<Base title="For archives, libraries, and museums | Unicorncat Consulting">
+  <div class="hero">
+    <Nav />
+    <div class="hero-band">
+      <div class="container hero-inner">
+        <div class="eyebrow eyebrow--dark hero-eyebrow">FOR ARCHIVES, LIBRARIES, AND MUSEUMS</div>
+        <h1>A chatbot that knows your content.</h1>
+        <p class="hero-lead">
+          We built the data pipeline and chatbot that let the American Heritage Center at the
+          University of Wyoming answer questions from their own collections. We'd like to build
+          yours.
+        </p>
+        <ContactTrigger variant="violet" label="Book a 20-minute call" />
+      </div>
+    </div>
+  </div>
+
+  <div class="container section problem-grid">
+    <div class="eyebrow problem-eyebrow">THE PROBLEM</div>
+    <div>
+      <p class="problem-lead">
+        Decades of finding aids in formats that only sort of agree with each other, and digitized
+        collections a search box can't reach. Meanwhile the reference questions keep arriving,
+        including at 11pm from a researcher three time zones away.
+      </p>
+      <p class="problem-body last">
+        You don't have the staff to answer them all. The records hold the answers. Getting them out
+        shouldn't require a reading-room appointment or a week of an archivist's time.
+      </p>
+    </div>
+  </div>
+
+  <div class="bordered-section">
+    <div class="container section">
+      <div class="eyebrow pilot-eyebrow">WHERE WE START</div>
+      <h2 class="pilot-title">The Collections Pilot</h2>
+      <p class="pilot-shape">One collection. A working chatbot your staff evaluates.</p>
+      <p class="pilot-body">
+        You pick the collection. We build the pipeline that makes it machine-readable and put a
+        chatbot on top that answers with citations. The pilot ends with your archivists trying to
+        break it. Then you have a working system and a clear answer on whether to go further.
+      </p>
+    </div>
+  </div>
+
+  <div class="bordered-section">
+    <div class="container section">
+      <div class="eyebrow answers-eyebrow">STRAIGHT ANSWERS</div>
+      <div class="answer-rows">
+        {
+          answers.map((item, i) => (
+            <div class:list={["answer-row", i === answers.length - 1 && "last"]}>
+              <h3>{item.q}</h3>
+              <p>{item.a}</p>
+            </div>
+          ))
+        }
+      </div>
+    </div>
+  </div>
+
+  <FooterPolished />
+</Base>
+
+<style>
+  .hero {
+    background: var(--uc-hero-gradient);
+  }
+  .hero-band {
+    border-top: 1px solid var(--rule-on-dark);
+  }
+  .hero-inner {
+    padding-top: 88px;
+    padding-bottom: 80px;
+  }
+  .hero-eyebrow {
+    margin-bottom: 20px;
+  }
+  h1 {
+    font-family: var(--font-display);
+    font-weight: 900;
+    font-size: 52px;
+    line-height: 1.08;
+    letter-spacing: -0.035em;
+    color: #fff;
+    margin: 0;
+    max-width: 880px;
+  }
+  .hero-lead {
+    font-size: 19px;
+    line-height: 1.6;
+    color: var(--uc-lavender);
+    max-width: 640px;
+    margin: 28px 0 36px 0;
+  }
+
+  .section {
+    padding-top: var(--section-pad);
+    padding-bottom: var(--section-pad);
+  }
+  .bordered-section {
+    border-top: 1px solid var(--uc-border);
+  }
+
+  .problem-grid {
+    display: grid;
+    grid-template-columns: 340px 1fr;
+    gap: 64px;
+    align-items: start;
+  }
+  .problem-eyebrow {
+    padding-top: 6px;
+  }
+  .problem-lead {
+    font-size: 22px;
+    line-height: 1.6;
+    color: var(--uc-text);
+    margin: 0 0 24px 0;
+    font-weight: 500;
+  }
+  .problem-body {
+    font-size: 17px;
+    line-height: 1.7;
+    color: var(--uc-text-2);
+    margin: 0 0 20px 0;
+  }
+  .problem-body.last {
+    margin-bottom: 0;
+  }
+
+  .pilot-eyebrow {
+    margin-bottom: 24px;
+  }
+  .pilot-title {
+    font-family: var(--font-display);
+    font-weight: 800;
+    font-size: 38px;
+    letter-spacing: -0.025em;
+    color: var(--uc-text);
+    margin: 0 0 12px 0;
+  }
+  .pilot-shape {
+    font-size: 20px;
+    line-height: 1.5;
+    color: var(--uc-text);
+    font-weight: 500;
+    margin: 0 0 32px 0;
+    max-width: 640px;
+  }
+  .pilot-body {
+    font-size: 16px;
+    line-height: 1.7;
+    color: var(--uc-text-2);
+    margin: 0;
+    max-width: 640px;
+  }
+
+  .answers-eyebrow {
+    margin-bottom: 16px;
+  }
+  .answer-rows {
+    display: flex;
+    flex-direction: column;
+  }
+  .answer-row {
+    display: grid;
+    grid-template-columns: 300px 1fr;
+    gap: 32px;
+    padding: 36px 0;
+    border-top: 1px solid var(--uc-border);
+    align-items: baseline;
+  }
+  .answer-row.last {
+    border-bottom: 1px solid var(--uc-border);
+  }
+  .answer-row h3 {
+    font-family: var(--font-display);
+    font-weight: 700;
+    font-size: 22px;
+    color: var(--uc-text);
+    margin: 0;
+    letter-spacing: -0.015em;
+  }
+  .answer-row p {
+    font-size: 16px;
+    line-height: 1.65;
+    color: var(--uc-text-2);
+    margin: 0;
+  }
+
+  @media (max-width: 1023px) {
+    h1 {
+      font-size: 38px;
+    }
+    .problem-grid {
+      grid-template-columns: 1fr;
+      gap: 24px;
+    }
+    .problem-eyebrow {
+      padding-top: 0;
+    }
+  }
+  @media (max-width: 767px) {
+    h1 {
+      font-size: 30px;
+    }
+    .problem-lead {
+      font-size: 19px;
+    }
+    .pilot-title {
+      font-size: 30px;
+    }
+    .answer-row {
+      grid-template-columns: 1fr;
+      gap: 8px;
+    }
+  }
+</style>
