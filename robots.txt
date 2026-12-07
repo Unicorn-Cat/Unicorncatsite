@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://unicorncatconsulting.com/sitemap-index.xml
