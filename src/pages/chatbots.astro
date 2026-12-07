@@ -1,0 +1,180 @@
+---
+import Base from "../layouts/base.astro";
+import Nav from "../components/Nav.astro";
+import ContactTrigger from "../components/ContactTrigger.astro";
+import FooterPolished from "../components/FooterPolished.astro";
+
+const how = [
+  {
+    title: "We start with your data",
+    body: "You have years of documents and data no search box can reach. We build the pipeline that cleans it up and makes it something a chatbot can actually answer from.",
+  },
+  {
+    title: "Answers you can check",
+    body: "Every answer cites the record it came from. When your data doesn't hold an answer, it says so.",
+  },
+  {
+    title: "Your team decides when it ships",
+    body: "A build ends with your people trying to break it. It goes live when they say it's right.",
+  },
+];
+
+const answers = [
+  {
+    q: "Where does our data go?",
+    a: "Nowhere. Your data and your users' queries stay yours and never train anyone's model. We secure it with standard best practices and tell you exactly which model runs where.",
+  },
+  {
+    q: "Can our team run it without you?",
+    a: "Yes. Every engagement ends with your team trained and a plain-English runbook. Success is you not needing to call us again.",
+  },
+  {
+    q: "Will it pass an accessibility review?",
+    a: "We build to WCAG accessibility standards.",
+  },
+];
+---
+
+<Base
+  title="AI chatbots built on your own data | Unicorncat Consulting"
+  description="Custom AI chatbots and the data pipelines behind them, built on your own documents and data, with a citation on every answer."
+>
+  <div class="hero">
+    <Nav />
+    <div class="hero-band">
+      <div class="container hero-inner">
+        <div class="eyebrow eyebrow--dark hero-eyebrow">AI CHATBOTS</div>
+        <h1>A chatbot built on your own data.</h1>
+        <p class="hero-lead">
+          We build the data pipeline that cleans up your documents and databases, and the chatbot
+          that answers from them. Every answer cites its source. We built one for the American
+          Heritage Center at the University of Wyoming.
+        </p>
+        <ContactTrigger variant="violet" label="Book a 20-minute call" />
+      </div>
+    </div>
+  </div>
+
+  <div class="bordered-section">
+    <div class="container section">
+      <div class="eyebrow how-eyebrow">HOW IT WORKS</div>
+      <div class="how-rows">
+        {
+          how.map((item, i) => (
+            <div class:list={["how-row", i === how.length - 1 && "last"]}>
+              <h3>{item.title}</h3>
+              <p>{item.body}</p>
+            </div>
+          ))
+        }
+      </div>
+    </div>
+  </div>
+
+  <div class="bordered-section">
+    <div class="container section">
+      <div class="eyebrow how-eyebrow">STRAIGHT ANSWERS</div>
+      <div class="how-rows">
+        {
+          answers.map((item, i) => (
+            <div class:list={["how-row", i === answers.length - 1 && "last"]}>
+              <h3>{item.q}</h3>
+              <p>{item.a}</p>
+            </div>
+          ))
+        }
+      </div>
+    </div>
+  </div>
+
+  <FooterPolished />
+</Base>
+
+<style>
+  .hero {
+    background: var(--uc-hero-gradient);
+  }
+  .hero-band {
+    border-top: 1px solid var(--rule-on-dark);
+  }
+  .hero-inner {
+    padding-top: 88px;
+    padding-bottom: 80px;
+  }
+  .hero-eyebrow {
+    margin-bottom: 20px;
+  }
+  h1 {
+    font-family: var(--font-display);
+    font-weight: 900;
+    font-size: 52px;
+    line-height: 1.08;
+    letter-spacing: -0.035em;
+    color: #fff;
+    margin: 0;
+    max-width: 860px;
+  }
+  .hero-lead {
+    font-size: 19px;
+    line-height: 1.6;
+    color: var(--uc-lavender);
+    max-width: 640px;
+    margin: 28px 0 36px 0;
+  }
+
+  .section {
+    padding-top: var(--section-pad);
+    padding-bottom: var(--section-pad);
+  }
+  .bordered-section {
+    border-top: 1px solid var(--uc-border);
+  }
+
+  .how-eyebrow {
+    margin-bottom: 16px;
+  }
+  .how-rows {
+    display: flex;
+    flex-direction: column;
+  }
+  .how-row {
+    display: grid;
+    grid-template-columns: 300px 1fr;
+    gap: 32px;
+    padding: 36px 0;
+    border-top: 1px solid var(--uc-border);
+    align-items: baseline;
+  }
+  .how-row.last {
+    border-bottom: 1px solid var(--uc-border);
+  }
+  .how-row h3 {
+    font-family: var(--font-display);
+    font-weight: 700;
+    font-size: 22px;
+    color: var(--uc-text);
+    margin: 0;
+    letter-spacing: -0.015em;
+  }
+  .how-row p {
+    font-size: 16px;
+    line-height: 1.65;
+    color: var(--uc-text-2);
+    margin: 0;
+  }
+
+  @media (max-width: 1023px) {
+    h1 {
+      font-size: 38px;
+    }
+  }
+  @media (max-width: 767px) {
+    h1 {
+      font-size: 30px;
+    }
+    .how-row {
+      grid-template-columns: 1fr;
+      gap: 8px;
+    }
+  }
+</style>

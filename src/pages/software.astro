@@ -1,0 +1,188 @@
+---
+import Base from "../layouts/base.astro";
+import Nav from "../components/Nav.astro";
+import ContactTrigger from "../components/ContactTrigger.astro";
+import FooterPolished from "../components/FooterPolished.astro";
+
+const how = [
+  {
+    title: "We watch the work first",
+    body: "Before we write code, we sit with the people doing the job and map where the hours actually go. The tool that helps is usually smaller than the one you'd spec.",
+  },
+  {
+    title: "We build the smallest thing that works",
+    body: "No platform projects, no year-long roadmaps. The two-week tool that pays for itself beats the six-figure system that never ships.",
+  },
+  {
+    title: "We leave you able to run it",
+    body: "Every build ends with your team trained and a plain-English runbook. Success is you not needing to call us again.",
+  },
+];
+---
+
+<Base
+  title="Custom software, scoped small and shipped fast | Unicorncat Consulting"
+  description="Connectors, internal tools, and automations for small and mid-sized organizations. Scoped small, shipped fast, documented so anyone can run it."
+>
+  <div class="hero">
+    <Nav />
+    <div class="hero-band">
+      <div class="container hero-inner">
+        <div class="eyebrow eyebrow--dark hero-eyebrow">CUSTOM SOFTWARE</div>
+        <h1>The tool your vendors say is impossible.</h1>
+        <p class="hero-lead">
+          Connectors, internal tools, and automations built for how your organization actually
+          works. Scoped small, shipped fast, documented so anyone can run it.
+        </p>
+        <ContactTrigger variant="violet" label="Book a 20-minute call" />
+      </div>
+    </div>
+  </div>
+
+  <div class="bordered-section">
+    <div class="container section">
+      <div class="eyebrow how-eyebrow">HOW WE WORK</div>
+      <div class="how-rows">
+        {
+          how.map((item, i) => (
+            <div class:list={["how-row", i === how.length - 1 && "last"]}>
+              <h3>{item.title}</h3>
+              <p>{item.body}</p>
+            </div>
+          ))
+        }
+      </div>
+    </div>
+  </div>
+
+  <div class="bordered-section">
+    <div class="container section build-grid">
+      <div class="eyebrow build-eyebrow">WHO BUILDS IT</div>
+      <div>
+        <p class="build-text">
+          Dylan Paulus builds the software. He has over 15 years of experience building software
+          and leading teams across game development, power grids, fintech, education, and asset
+          management. If a vendor says it can't be done, this is the desk it lands on.
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <FooterPolished />
+</Base>
+
+<style>
+  .hero {
+    background: var(--uc-hero-gradient);
+  }
+  .hero-band {
+    border-top: 1px solid var(--rule-on-dark);
+  }
+  .hero-inner {
+    padding-top: 88px;
+    padding-bottom: 80px;
+  }
+  .hero-eyebrow {
+    margin-bottom: 20px;
+  }
+  h1 {
+    font-family: var(--font-display);
+    font-weight: 900;
+    font-size: 52px;
+    line-height: 1.08;
+    letter-spacing: -0.035em;
+    color: #fff;
+    margin: 0;
+    max-width: 860px;
+  }
+  .hero-lead {
+    font-size: 19px;
+    line-height: 1.6;
+    color: var(--uc-lavender);
+    max-width: 640px;
+    margin: 28px 0 36px 0;
+  }
+
+  .section {
+    padding-top: var(--section-pad);
+    padding-bottom: var(--section-pad);
+  }
+  .bordered-section {
+    border-top: 1px solid var(--uc-border);
+  }
+
+  .how-eyebrow {
+    margin-bottom: 16px;
+  }
+  .how-rows {
+    display: flex;
+    flex-direction: column;
+  }
+  .how-row {
+    display: grid;
+    grid-template-columns: 300px 1fr;
+    gap: 32px;
+    padding: 36px 0;
+    border-top: 1px solid var(--uc-border);
+    align-items: baseline;
+  }
+  .how-row.last {
+    border-bottom: 1px solid var(--uc-border);
+  }
+  .how-row h3 {
+    font-family: var(--font-display);
+    font-weight: 700;
+    font-size: 22px;
+    color: var(--uc-text);
+    margin: 0;
+    letter-spacing: -0.015em;
+  }
+  .how-row p {
+    font-size: 16px;
+    line-height: 1.65;
+    color: var(--uc-text-2);
+    margin: 0;
+  }
+
+  .build-grid {
+    display: grid;
+    grid-template-columns: 340px 1fr;
+    gap: 64px;
+    align-items: start;
+  }
+  .build-eyebrow {
+    padding-top: 6px;
+  }
+  .build-text {
+    font-size: 19px;
+    line-height: 1.7;
+    color: var(--uc-text);
+    margin: 0;
+    max-width: 680px;
+  }
+
+  @media (max-width: 1023px) {
+    h1 {
+      font-size: 38px;
+    }
+    .build-grid {
+      grid-template-columns: 1fr;
+      gap: 24px;
+    }
+    .build-eyebrow {
+      padding-top: 0;
+    }
+  }
+  @media (max-width: 767px) {
+    h1 {
+      font-size: 30px;
+    }
+    .how-row {
+      grid-template-columns: 1fr;
+      gap: 8px;
+    }
+    .build-text {
+      font-size: 17px;
+    }
+  }
+</style>

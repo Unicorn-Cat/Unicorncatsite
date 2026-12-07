@@ -14,14 +14,20 @@ const services = [
   {
     title: "AI chatbots and data pipelines",
     body: "You have years of documents and data no search box can reach. We build the pipeline that cleans it up and the chatbot that answers from it, with a citation on every answer. We built one for the American Heritage Center at the University of Wyoming.",
+    href: "chatbots",
+    linkLabel: "More about chatbots →",
   },
   {
     title: "Custom software",
     body: "The connector, the internal tool, the automation your vendors say is impossible. Scoped small, shipped fast, documented so anyone can run it.",
+    href: "software",
+    linkLabel: "More about custom software →",
   },
   {
     title: "Training and adoption",
     body: "Hands-on intensives built around your team's real work. Alex has trained over 1,000 professionals across the US, Asia, and Europe. People leave with tools they built themselves and the habits to keep using them.",
+    href: "training",
+    linkLabel: "More about training →",
   },
 ];
 ---
@@ -81,7 +87,14 @@ const services = [
         services.map((s, i) => (
           <div class:list={["uc-row", "service-row", i === services.length - 1 && "last"]}>
             <h3>{s.title}</h3>
-            <p>{s.body}</p>
+            <div>
+              <p>{s.body}</p>
+              {s.href && (
+                <a class="service-link" href={s.href}>
+                  {s.linkLabel}
+                </a>
+              )}
+            </div>
           </div>
         ))
       }
@@ -279,6 +292,13 @@ const services = [
     line-height: 1.65;
     color: var(--uc-text-2);
     margin: 0;
+  }
+  .service-link {
+    display: inline-block;
+    margin-top: 12px;
+    font-size: 15px;
+    font-weight: 600;
+    color: var(--uc-violet);
   }
 
   .image-break {

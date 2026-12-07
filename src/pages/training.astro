@@ -1,0 +1,190 @@
+---
+import Base from "../layouts/base.astro";
+import Nav from "../components/Nav.astro";
+import ContactTrigger from "../components/ContactTrigger.astro";
+import FooterPolished from "../components/FooterPolished.astro";
+
+const how = [
+  {
+    title: "Built around your work",
+    body: "We start from the tasks your team already does and the documents they do them with. No generic prompt decks.",
+  },
+  {
+    title: "Everyone builds something",
+    body: "People leave with tools they built themselves for their own jobs, and the habits to keep using them.",
+  },
+  {
+    title: "Honest about limits",
+    body: "AI is wrong for plenty of tasks. Part of the training is learning to tell which, and when AI is the wrong answer, we say so.",
+  },
+];
+---
+
+<Base
+  title="Hands-on AI training for teams | Unicorncat Consulting"
+  description="Hands-on AI training built around your team's real work, led by a trainer with over 1,000 professionals taught across the US, Asia, and Europe."
+>
+  <div class="hero">
+    <Nav />
+    <div class="hero-band">
+      <div class="container hero-inner">
+        <div class="eyebrow eyebrow--dark hero-eyebrow">TEAM TRAINING</div>
+        <h1>Hands-on AI training for your team.</h1>
+        <p class="hero-lead">
+          Intensives built around the work your team already does, led by Alex Gunter. He has
+          trained over 1,000 professionals across the US, Asia, and Europe on practical, ethical
+          AI. People leave with tools they built themselves.
+        </p>
+        <ContactTrigger variant="violet" label="Book a 20-minute call" />
+      </div>
+    </div>
+  </div>
+
+  <div class="bordered-section">
+    <div class="container section">
+      <div class="eyebrow how-eyebrow">HOW IT WORKS</div>
+      <div class="how-rows">
+        {
+          how.map((item, i) => (
+            <div class:list={["how-row", i === how.length - 1 && "last"]}>
+              <h3>{item.title}</h3>
+              <p>{item.body}</p>
+            </div>
+          ))
+        }
+      </div>
+    </div>
+  </div>
+
+  <div class="bordered-section">
+    <div class="container section lead-grid">
+      <div class="eyebrow lead-eyebrow">WHO LEADS IT</div>
+      <div>
+        <p class="lead-text">
+          Alex Gunter leads every session. He's a USAF veteran, an early adopter of AI, and the
+          process and training lead at Unicorncat. The training is where most of our other work
+          starts: once a team knows what AI is actually good for, the useful projects name
+          themselves.
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <FooterPolished />
+</Base>
+
+<style>
+  .hero {
+    background: var(--uc-hero-gradient);
+  }
+  .hero-band {
+    border-top: 1px solid var(--rule-on-dark);
+  }
+  .hero-inner {
+    padding-top: 88px;
+    padding-bottom: 80px;
+  }
+  .hero-eyebrow {
+    margin-bottom: 20px;
+  }
+  h1 {
+    font-family: var(--font-display);
+    font-weight: 900;
+    font-size: 52px;
+    line-height: 1.08;
+    letter-spacing: -0.035em;
+    color: #fff;
+    margin: 0;
+    max-width: 860px;
+  }
+  .hero-lead {
+    font-size: 19px;
+    line-height: 1.6;
+    color: var(--uc-lavender);
+    max-width: 640px;
+    margin: 28px 0 36px 0;
+  }
+
+  .section {
+    padding-top: var(--section-pad);
+    padding-bottom: var(--section-pad);
+  }
+  .bordered-section {
+    border-top: 1px solid var(--uc-border);
+  }
+
+  .how-eyebrow {
+    margin-bottom: 16px;
+  }
+  .how-rows {
+    display: flex;
+    flex-direction: column;
+  }
+  .how-row {
+    display: grid;
+    grid-template-columns: 300px 1fr;
+    gap: 32px;
+    padding: 36px 0;
+    border-top: 1px solid var(--uc-border);
+    align-items: baseline;
+  }
+  .how-row.last {
+    border-bottom: 1px solid var(--uc-border);
+  }
+  .how-row h3 {
+    font-family: var(--font-display);
+    font-weight: 700;
+    font-size: 22px;
+    color: var(--uc-text);
+    margin: 0;
+    letter-spacing: -0.015em;
+  }
+  .how-row p {
+    font-size: 16px;
+    line-height: 1.65;
+    color: var(--uc-text-2);
+    margin: 0;
+  }
+
+  .lead-grid {
+    display: grid;
+    grid-template-columns: 340px 1fr;
+    gap: 64px;
+    align-items: start;
+  }
+  .lead-eyebrow {
+    padding-top: 6px;
+  }
+  .lead-text {
+    font-size: 19px;
+    line-height: 1.7;
+    color: var(--uc-text);
+    margin: 0;
+    max-width: 680px;
+  }
+
+  @media (max-width: 1023px) {
+    h1 {
+      font-size: 38px;
+    }
+    .lead-grid {
+      grid-template-columns: 1fr;
+      gap: 24px;
+    }
+    .lead-eyebrow {
+      padding-top: 0;
+    }
+  }
+  @media (max-width: 767px) {
+    h1 {
+      font-size: 30px;
+    }
+    .how-row {
+      grid-template-columns: 1fr;
+      gap: 8px;
+    }
+    .lead-text {
+      font-size: 17px;
+    }
+  }
+</style>
