@@ -37,6 +37,8 @@ Rules:
 4. "Is" and "has", never "serves as", "boasts", "offers", "features".
 5. Repeat the plain noun (chatbot, pipeline, tool). Elegant variation is a tell.
 6. Say what you won't do. "When AI is the wrong answer, we say so" is already on the about page and is the best line on the site. Protect it.
+7. No pleonasm. If a word can go without changing the meaning, it goes: "in order to" is "to", "completely eliminate" is "eliminate", "collaborate together" is "collaborate".
+8. In emails and outreach too: no openers that count things ("Two asks", "First:"), no telling the reader they can say no, no stacked reassurances, no punchy idioms, no flattery through scarcity, no asks with an add-on, no subjectless fragments for style, no "ask" as a noun. Vary sentence rhythm instead of defaulting to groups of three.
 
 Banned words: unlock, unleash, empower, supercharge, seamless, leverage, cutting-edge, transformative, robust, end-to-end, revolutionize, elevate, solutions (as a noun by itself).
 
@@ -112,7 +114,7 @@ Current: "Unicorncat Consulting — AI that your team actually uses". Decent. Sl
 
 Mostly keep. This is the best-written page on the site. Specific notes:
 
-1. Hero "Meaningful work. Not bullshit." stays. The lead paragraph ("most technology consulting is theater...") stays.
+1. Hero is "Meaningful work. No bullsh*t" (Dylan's exact wording, Dec 2026). The lead paragraph ("most technology consulting is theater...") stays.
 2. Change "small and mid-sized companies" to "small and mid-sized organizations". One word, and archives, museums, and university departments stop being excluded by the copy.
 3. The "What we believe" section is strong, especially "When AI is the wrong answer, we say so." No changes.
 4. The three "How we work" rows are strong and falsifiable. No changes.

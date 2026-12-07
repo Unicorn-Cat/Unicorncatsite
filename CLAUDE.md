@@ -79,8 +79,20 @@ list, ask Dylan instead of writing it.
 Avoid AI-sounding writing: no "not X, but Y" or "X, not Y" constructions, no rule-of-three
 fragment strings, no trailing "-ing" analysis clauses, no "unlock/seamless/leverage/cutting-edge/
 transformative/robust/empower", no "serves as/boasts/offers" for "is/has", no em-dash-heavy
-prose, no vague attribution ("institutions increasingly recognize"). Every line should be
-falsifiable and read aloud like a person talking.
+prose, no vague attribution ("institutions increasingly recognize"). No pleonasm: cut words that
+add nothing ("in order to" → "to", "completely eliminate" → "eliminate", "collaborate together",
+"end result", "future plans", "absolutely essential", "basic fundamentals"). If a word can go
+without changing the meaning, it goes. Every line should be falsifiable and read aloud like a
+person talking.
+
+More banned patterns (Dylan, Dec 2026), for emails and outreach as much as site copy: openers
+that count things ("Two asks", "First:", "Second:"); telling the reader they can say no ("easy to
+say no to", "veto anything", "politely"); stacking several reassurances; punchy idioms ("make it
+land", "hop on a call", "take it from there"); flattery through scarcity ("almost nobody has a
+story like yours"); asks with an add-on ("X would be even better"); subjectless fragments used
+for style ("Happy to..."); "ask" used as a noun; a clause that restates an earlier one. Vary
+rhythm: a group of three is fine now and then, but don't default to triads or runs of short
+parallel clauses.
 
 ### Team facts for all copy
 
