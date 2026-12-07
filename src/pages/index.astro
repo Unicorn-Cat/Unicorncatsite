@@ -10,6 +10,20 @@ import { formatMonthYear, sortByDateDesc, visiblePosts } from "../lib/blog";
 const posts = sortByDateDesc(visiblePosts(await getCollection("blog")));
 const blogCards = posts.filter((p) => !p.data.pinned).slice(0, 3);
 
+const orgSchema = {
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  name: "Unicorncat Consulting",
+  url: "https://unicorncatconsulting.com",
+  logo: "https://unicorncatconsulting.com/logo-new.png",
+  email: "alex@unicorncatconsulting.com",
+  founder: [
+    { "@type": "Person", name: "Alex Gunter" },
+    { "@type": "Person", name: "Dylan Paulus" },
+  ],
+  sameAs: ["https://www.linkedin.com/company/unicorncat-consulting"],
+};
+
 const services = [
   {
     title: "AI chatbots and data pipelines",
@@ -32,7 +46,12 @@ const services = [
 ];
 ---
 
-<Base title="Unicorncat Consulting | AI chatbots built on your own data">
+<Base
+  title="Unicorncat Consulting | AI chatbots built on your own data"
+  description="Unicorncat Consulting trains teams on practical AI, builds custom software, and builds the data pipelines behind chatbots that answer from your own data."
+>
+  <script type="application/ld+json" set:html={JSON.stringify(orgSchema)} />
+
   <!-- Dark hero -->
   <div class="hero">
     <Nav />

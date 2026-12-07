@@ -50,7 +50,11 @@ const headerLabel =
     categoryLabel ?? category.charAt(0).toUpperCase() + category.slice(1);
 ---
 
-<Base title={`${title} — Unicorncat Consulting`} board>
+<Base
+    title={`${title} — Unicorncat Consulting`}
+    description={post.data.description ?? post.data.excerpt}
+    board
+>
     <!-- Brand nav + dark masthead -->
     <div class="masthead">
         <Nav active="blog" />

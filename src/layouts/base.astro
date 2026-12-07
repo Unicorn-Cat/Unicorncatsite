@@ -17,6 +17,9 @@ const {
     board = false,
     noindex = false,
 } = Astro.props;
+
+const canonical = Astro.site ? new URL(Astro.url.pathname, Astro.site) : undefined;
+const ogImage = Astro.site ? new URL("logo-new.png", Astro.site) : undefined;
 ---
 
 <!doctype html>
@@ -28,6 +31,15 @@ const {
         <title>{title}</title>
         {description && <meta name="description" content={description} />}
         {noindex && <meta name="robots" content="noindex" />}
+        {canonical && !noindex && <link rel="canonical" href={canonical} />}
+
+        <meta property="og:title" content={title} />
+        {description && <meta property="og:description" content={description} />}
+        <meta property="og:type" content="website" />
+        {canonical && <meta property="og:url" content={canonical} />}
+        {ogImage && <meta property="og:image" content={ogImage} />}
+        <meta property="og:site_name" content="Unicorncat Consulting" />
+        <meta name="twitter:card" content="summary" />
 
         {/* Base href keeps root-relative-free links working on PR preview subpaths */}
         <base href={process.env.BASE_URL || "/"} />

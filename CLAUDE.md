@@ -22,6 +22,11 @@ for it with the legacy `resolve` package, which ignores `exports`. A newer versi
 makes `astro check` claim the package is missing and prompt to install it. Bumping requires upgrading
 Astro first.
 
+**`@astrojs/sitemap` is pinned to `3.1.6` for the same reason** — 3.7.x expects Astro 5's
+`astro:build:done` shape and crashes the Astro 4.11 build with "Cannot read properties of undefined
+(reading 'reduce')". The sitemap filter excludes `/archives` on purpose: that page stays out of
+search until it gets an internal link.
+
 Visual verification is done with headless Chrome screenshots against the dev server, e.g.:
 
 ```bash
