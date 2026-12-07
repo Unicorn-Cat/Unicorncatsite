@@ -92,7 +92,10 @@ land", "hop on a call", "take it from there"); flattery through scarcity ("almos
 story like yours"); asks with an add-on ("X would be even better"); subjectless fragments used
 for style ("Happy to..."); "ask" used as a noun; a clause that restates an earlier one. Vary
 rhythm: a group of three is fine now and then, but don't default to triads or runs of short
-parallel clauses.
+parallel clauses. Same for compound sentences (over-coordination): don't default to two clauses
+hinged on "and" or "but". When the conjunction adds nothing, the second clause becomes its own
+sentence. Stagger sentence shapes and lengths; a compound sentence is fine when the join carries
+meaning, not as the house rhythm.
 
 ### Team facts for all copy
 

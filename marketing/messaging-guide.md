@@ -38,7 +38,7 @@ Rules:
 5. Repeat the plain noun (chatbot, pipeline, tool). Elegant variation is a tell.
 6. Say what you won't do. "When AI is the wrong answer, we say so" is already on the about page and is the best line on the site. Protect it.
 7. No pleonasm. If a word can go without changing the meaning, it goes: "in order to" is "to", "completely eliminate" is "eliminate", "collaborate together" is "collaborate".
-8. In emails and outreach too: no openers that count things ("Two asks", "First:"), no telling the reader they can say no, no stacked reassurances, no punchy idioms, no flattery through scarcity, no asks with an add-on, no subjectless fragments for style, no "ask" as a noun. Vary sentence rhythm instead of defaulting to groups of three.
+8. In emails and outreach too: no openers that count things ("Two asks", "First:"), no telling the reader they can say no, no stacked reassurances, no punchy idioms, no flattery through scarcity, no asks with an add-on, no subjectless fragments for style, no "ask" as a noun. Vary sentence rhythm instead of defaulting to groups of three or to compound sentences (two clauses hinged on "and"/"but"); when the conjunction adds nothing, split the sentence.
 
 Banned words: unlock, unleash, empower, supercharge, seamless, leverage, cutting-edge, transformative, robust, end-to-end, revolutionize, elevate, solutions (as a noun by itself).
 
